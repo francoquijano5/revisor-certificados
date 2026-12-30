@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# Certificados y claves: nunca se suben al repositorio
+*.pem
+*.crt
+*.cer
+*.der
+*.key
+*.p12
+*.pfx
+# Informes: contienen datos de tus equipos
+informe*.json
+informe*.txt
